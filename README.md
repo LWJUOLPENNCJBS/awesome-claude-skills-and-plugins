@@ -54,19 +54,22 @@ cp -r <repo>/skills/<skill-name> .claude/skills/
 
 - [🏛️ Official Anthropic](#official-anthropic) (9)
 - [🏢 Official Company Skills](#official-company-skills) (12)
-- [🛒 Plugin Marketplaces](#plugin-marketplaces) (12)
-- [⚙️ Engineering Workflow Skills](#engineering-workflow-skills) (19)
+- [🛒 Plugin Marketplaces](#plugin-marketplaces) (13)
+- [⚙️ Engineering Workflow Skills](#engineering-workflow-skills) (21)
 - [🗺️ Codebase Understanding](#codebase-understanding) (6)
 - [🧠 Memory & Context](#memory-context) (5)
 - [🧰 Claude Code Quality-of-Life Plugins](#claude-code-qualityoflife-plugins) (9)
-- [🎨 Design & Frontend](#design-frontend) (13)
+- [🎨 Design & Frontend](#design-frontend) (25)
+- [🧭 Product, Startups & Business](#product-startups-business) (9)
+- [📊 Data & Analytics](#data-analytics) (3)
+- [🧪 Testing & QA](#testing-qa) (3)
 - [🎬 Video, Animation & 3D](#video-animation-3d) (11)
-- [📈 Marketing, SEO & Growth](#marketing-seo-growth) (7)
+- [📈 Marketing, SEO & Growth](#marketing-seo-growth) (26)
 - [💼 Career & Job Search](#career-job-search) (1)
 - [🔬 Research & Science](#research-science) (5)
-- [🛡️ Security (Defensive)](#security-defensive) (3)
-- [☁️ Cloud & DevOps](#cloud-devops) (2)
-- [📱 Mobile](#mobile) (2)
+- [🛡️ Security (Defensive)](#security-defensive) (16)
+- [☁️ Cloud & DevOps](#cloud-devops) (7)
+- [📱 Mobile](#mobile) (4)
 - [🎮 Game Development](#game-development) (3)
 - [💹 Finance & Trading](#finance-trading) (2)
 - [📝 Writing, Docs & Productivity](#writing-docs-productivity) (10)
@@ -137,6 +140,7 @@ Add once with `/plugin marketplace add <owner>/<repo>`, then install plugins fro
 | [agent-sh/agentsys](https://github.com/agent-sh/agentsys) | Plugins, agents and skills that automate everything around writing code. | ![](https://img.shields.io/github/stars/agent-sh/agentsys?style=flat-square&label=) |
 | [numman-ali/n-skills](https://github.com/numman-ali/n-skills) | Curated plugin marketplace that works with Claude Code and Codex. | ![](https://img.shields.io/github/stars/numman-ali/n-skills?style=flat-square&label=) |
 | [fivetaku/gptaku_plugins](https://github.com/fivetaku/gptaku_plugins) | Marketplace aimed at people becoming AI-native. | ![](https://img.shields.io/github/stars/fivetaku/gptaku_plugins?style=flat-square&label=) |
+| [jeremylongshore/tons-of-skills-marketplace](https://github.com/jeremylongshore/tons-of-skills-marketplace) | Model-agnostic skills platform with its own package manager. | ![](https://img.shields.io/github/stars/jeremylongshore/tons-of-skills-marketplace?style=flat-square&label=) |
 
 [⬆ back to top](#top)
 
@@ -167,6 +171,8 @@ Make Claude plan, test, debug and ship like a senior engineer.
 | [CloudAI-X/claude-workflow-v2](https://github.com/CloudAI-X/claude-workflow-v2) | Universal workflow plugin with agents, skills, hooks and commands. | ![](https://img.shields.io/github/stars/CloudAI-X/claude-workflow-v2?style=flat-square&label=) |
 | [nyldn/claude-octopus](https://github.com/nyldn/claude-octopus) | Runs several models on one task and surfaces where they disagree. | ![](https://img.shields.io/github/stars/nyldn/claude-octopus?style=flat-square&label=) |
 | [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) | Spec-driven development: specify, plan and implement features. | ![](https://img.shields.io/github/stars/gemini-cli-extensions/conductor?style=flat-square&label=) |
+| [tw93/Waza](https://github.com/tw93/Waza) | Familiar engineering habits turned into runnable skills. | ![](https://img.shields.io/github/stars/tw93/Waza?style=flat-square&label=) |
+| [levnikolaevich/claude-code-skills](https://github.com/levnikolaevich/claude-code-skills) | Discovery, architecture, implementation, review and delivery skills. | ![](https://img.shields.io/github/stars/levnikolaevich/claude-code-skills?style=flat-square&label=) |
 
 [⬆ back to top](#top)
 
@@ -236,6 +242,60 @@ Make Claude plan, test, debug and ship like a senior engineer.
 | [plugin87/ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) | Design-system skills with tokens, WCAG checks and build gates. | ![](https://img.shields.io/github/stars/plugin87/ux-ui-agent-skills?style=flat-square&label=) |
 | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | HTML-native design: prototypes, slides, infographics and animations. | ![](https://img.shields.io/github/stars/alchaincyf/huashu-design?style=flat-square&label=) |
 | [wilwaldon/Claude-Code-Frontend-Design-Toolkit](https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit) | Roundup of skills, plugins and MCPs for better-looking frontends. | ![](https://img.shields.io/github/stars/wilwaldon/Claude-Code-Frontend-Design-Toolkit?style=flat-square&label=) |
+| [grab/cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) | Lets Claude Code read and edit Figma designs (by Grab). | ![](https://img.shields.io/github/stars/grab/cursor-talk-to-figma-mcp?style=flat-square&label=) |
+| [onlook-dev/onlook](https://github.com/onlook-dev/onlook) | Open-source visual editor to design with real code alongside Claude Code. | ![](https://img.shields.io/github/stars/onlook-dev/onlook?style=flat-square&label=) |
+| [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) | Explore several UI directions, compare side by side, refine against screenshots. | ![](https://img.shields.io/github/stars/oil-oil/oil-ui?style=flat-square&label=) |
+| [feimacode/open-design-agent-kit](https://github.com/feimacode/open-design-agent-kit) | Posters, social posts, slides and landing pages from 198 design systems. | ![](https://img.shields.io/github/stars/feimacode/open-design-agent-kit?style=flat-square&label=) |
+| [doop-design/doop](https://github.com/doop-design/doop) | Multiplayer design canvas where humans and agents design together. | ![](https://img.shields.io/github/stars/doop-design/doop?style=flat-square&label=) |
+| [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) | Steers the model away from average picks for names, logos, posters and UI. | ![](https://img.shields.io/github/stars/mankidev/antialgorithm?style=flat-square&label=) |
+| [educlopez/ui-craft](https://github.com/educlopez/ui-craft) | Design-engineering system for craft-quality UI. | ![](https://img.shields.io/github/stars/educlopez/ui-craft?style=flat-square&label=) |
+| [Adityaraj0421/naksha-studio](https://github.com/Adityaraj0421/naksha-studio) | A virtual design team: 30 roles and 70 commands. | ![](https://img.shields.io/github/stars/Adityaraj0421/naksha-studio?style=flat-square&label=) |
+| [ckryptickunal/OpenDesigner](https://github.com/ckryptickunal/OpenDesigner) | Turns a few answers into a design system so everything you build matches. | ![](https://img.shields.io/github/stars/ckryptickunal/OpenDesigner?style=flat-square&label=) |
+| [neonwatty/logo-designer-skill](https://github.com/neonwatty/logo-designer-skill) | Create and refine SVG logos through guided iteration. | ![](https://img.shields.io/github/stars/neonwatty/logo-designer-skill?style=flat-square&label=) |
+| [oil-oil/beautify-github-readme](https://github.com/oil-oil/beautify-github-readme) | Makes GitHub READMEs good-looking and easy to read. | ![](https://img.shields.io/github/stars/oil-oil/beautify-github-readme?style=flat-square&label=) |
+| [RayVelez27/instalanding.ai](https://github.com/RayVelez27/instalanding.ai) | Library of single-file HTML landing pages and motion components. | ![](https://img.shields.io/github/stars/RayVelez27/instalanding.ai?style=flat-square&label=) |
+
+[⬆ back to top](#top)
+
+<a id="product-startups-business"></a>
+
+## 🧭 Product, Startups & Business
+
+| Repository | What it does | Stars |
+|---|---|---|
+| [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | 1,300+ professional skills: PRDs, postmortems, briefs and more. | ![](https://img.shields.io/github/stars/mohitagw15856/pm-claude-skills?style=flat-square&label=) |
+| [RefoundAI/lenny-skills](https://github.com/RefoundAI/lenny-skills) | 86 product-management skills drawn from Lenny's Podcast. | ![](https://img.shields.io/github/stars/RefoundAI/lenny-skills?style=flat-square&label=) |
+| [product-on-purpose/pm-skills](https://github.com/product-on-purpose/pm-skills) | 68 PM skills covering discovery, design sprints and delivery. | ![](https://img.shields.io/github/stars/product-on-purpose/pm-skills?style=flat-square&label=) |
+| [phuryn/product-engineering](https://github.com/phuryn/product-engineering) | 38 skills to decide what to build, build it, review it and ship it. | ![](https://img.shields.io/github/stars/phuryn/product-engineering?style=flat-square&label=) |
+| [emotixco/claude-skills-founder](https://github.com/emotixco/claude-skills-founder) | Founder skills: product briefs, competitor analysis, pricing, pitch decks, GTM. | ![](https://img.shields.io/github/stars/emotixco/claude-skills-founder?style=flat-square&label=) |
+| [TechNomadCode/AI-Product-Development-Toolkit](https://github.com/TechNomadCode/AI-Product-Development-Toolkit) | Plan, build and launch products: PRD prompts and an app starter. | ![](https://img.shields.io/github/stars/TechNomadCode/AI-Product-Development-Toolkit?style=flat-square&label=) |
+| [anombyte93/prd-taskmaster](https://github.com/anombyte93/prd-taskmaster) | Turns a goal into a validated PRD and an ordered task graph. | ![](https://img.shields.io/github/stars/anombyte93/prd-taskmaster?style=flat-square&label=) |
+| [TexasBedouin/vibe-check](https://github.com/TexasBedouin/vibe-check) | Takes beginners from a vague idea to a buildable plan, then guides the build. | ![](https://img.shields.io/github/stars/TexasBedouin/vibe-check?style=flat-square&label=) |
+| [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills) | 400+ skills across PM, design, marketing, compliance and ops. | ![](https://img.shields.io/github/stars/borghei/Claude-Skills?style=flat-square&label=) |
+
+[⬆ back to top](#top)
+
+<a id="data-analytics"></a>
+
+## 📊 Data & Analytics
+
+| Repository | What it does | Stars |
+|---|---|---|
+| [Kaelio/ktx](https://github.com/Kaelio/ktx) | Context layer so agents query your analytics databases accurately. | ![](https://img.shields.io/github/stars/Kaelio/ktx?style=flat-square&label=) |
+| [alchaincyf/huashu-excel](https://github.com/alchaincyf/huashu-excel) | Excel and data analysis end to end: clean, analyse, reconcile, deliver. | ![](https://img.shields.io/github/stars/alchaincyf/huashu-excel?style=flat-square&label=) |
+| [data-goblin/power-bi-agentic-development](https://github.com/data-goblin/power-bi-agentic-development) | Power BI and Microsoft Fabric skills, agents and hooks. | ![](https://img.shields.io/github/stars/data-goblin/power-bi-agentic-development?style=flat-square&label=) |
+
+[⬆ back to top](#top)
+
+<a id="testing-qa"></a>
+
+## 🧪 Testing & QA
+
+| Repository | What it does | Stars |
+|---|---|---|
+| [petrkindlmann/qa-skills](https://github.com/petrkindlmann/qa-skills) | 50 QA and test-automation skills (Playwright, Cypress, CI). | ![](https://img.shields.io/github/stars/petrkindlmann/qa-skills?style=flat-square&label=) |
+| [PramodDutta/qaskills](https://github.com/PramodDutta/qaskills) | Curated directory of testing skills for coding agents. | ![](https://img.shields.io/github/stars/PramodDutta/qaskills?style=flat-square&label=) |
+| [av/facts](https://github.com/av/facts) | Fact-driven, test-backed specs instead of fluffy ones. | ![](https://img.shields.io/github/stars/av/facts?style=flat-square&label=) |
 
 [⬆ back to top](#top)
 
@@ -272,6 +332,25 @@ Make Claude plan, test, debug and ship like a senior engineer.
 | [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | SEO MCP server and skills on your real GSC/GA4 data. | ![](https://img.shields.io/github/stars/Ryze-AI-Adgent/open-seo-mcp-skills?style=flat-square&label=) |
 | [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) | SEO, GEO and ads skills for agents. | ![](https://img.shields.io/github/stars/nowork-studio/notfair-plugin?style=flat-square&label=) |
 | [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | Skills for running an Instagram account: Reels hooks, captions and research. | ![](https://img.shields.io/github/stars/Jakeschincariol/instagram-agent-skill?style=flat-square&label=) |
+| [irinabuht12-oss/marketing-skills](https://github.com/irinabuht12-oss/marketing-skills) | 49 marketing skills for Google Ads, Meta Ads, SEO and AI visibility. | ![](https://img.shields.io/github/stars/irinabuht12-oss/marketing-skills?style=flat-square&label=) |
+| [zubair-trabzada/ai-marketing-claude](https://github.com/zubair-trabzada/ai-marketing-claude) | Marketing suite: site audits, copy, email sequences, ad campaigns and PDF reports. | ![](https://img.shields.io/github/stars/zubair-trabzada/ai-marketing-claude?style=flat-square&label=) |
+| [AgriciDaniel/claude-blog](https://github.com/AgriciDaniel/claude-blog) | Researched, answer-first blog posts scored by an independent reviewer before shipping. | ![](https://img.shields.io/github/stars/AgriciDaniel/claude-blog?style=flat-square&label=) |
+| [Illyism/seo-skills](https://github.com/Illyism/seo-skills) | 30 SEO skills: technical audits, SERP workflows, backlinks and GEO. | ![](https://img.shields.io/github/stars/Illyism/seo-skills?style=flat-square&label=) |
+| [AminForou/mcp-gsc](https://github.com/AminForou/mcp-gsc) | Google Search Console insights inside Claude. | ![](https://img.shields.io/github/stars/AminForou/mcp-gsc?style=flat-square&label=) |
+| [onvoyage-ai/gtm-engineer-skills](https://github.com/onvoyage-ai/gtm-engineer-skills) | Raises a site's AEO/GEO scores for AI search engines. | ![](https://img.shields.io/github/stars/onvoyage-ai/gtm-engineer-skills?style=flat-square&label=) |
+| [ReScienceLab/opc-skills](https://github.com/ReScienceLab/opc-skills) | Skills for solopreneurs: SEO, GEO and one-person-company workflows. | ![](https://img.shields.io/github/stars/ReScienceLab/opc-skills?style=flat-square&label=) |
+| [dansugc/reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing) | Paste a link and see the marketing behind it: ads, social, SEO, Reddit, funnel. | ![](https://img.shields.io/github/stars/dansugc/reverse-engineer-marketing?style=flat-square&label=) |
+| [boringmarketer/boring-marketing-skills](https://github.com/boringmarketer/boring-marketing-skills) | 32 practical skills for positioning, copy, landing pages, ads and local business. | ![](https://img.shields.io/github/stars/boringmarketer/boring-marketing-skills?style=flat-square&label=) |
+| [indranilbanerjee/digital-marketing-pro](https://github.com/indranilbanerjee/digital-marketing-pro) | Digital marketing OS: strategy, SEO, paid media, content, CRM and analytics. | ![](https://img.shields.io/github/stars/indranilbanerjee/digital-marketing-pro?style=flat-square&label=) |
+| [Yuzzyuk/marketing-os](https://github.com/Yuzzyuk/marketing-os) | A marketing department in one skill: audits, hook engine, graded copy, launches. | ![](https://img.shields.io/github/stars/Yuzzyuk/marketing-os?style=flat-square&label=) |
+| [social-media-skills/skills](https://github.com/social-media-skills/skills) | 106 social media skills for strategy, writing, video and platform growth. | ![](https://img.shields.io/github/stars/social-media-skills/skills?style=flat-square&label=) |
+| [BrianRWagner/ai-marketing-skills](https://github.com/BrianRWagner/ai-marketing-skills) | 20 marketing and branding skills that actually execute. | ![](https://img.shields.io/github/stars/BrianRWagner/ai-marketing-skills?style=flat-square&label=) |
+| [Affitor/affiliate-skills](https://github.com/Affitor/affiliate-skills) | 50 affiliate-marketing skills from research to landing page. | ![](https://img.shields.io/github/stars/Affitor/affiliate-skills?style=flat-square&label=) |
+| [smixs/creative-director-skill](https://github.com/smixs/creative-director-skill) | Creative-director ideation backed by a library of award-winning ad cases. | ![](https://img.shields.io/github/stars/smixs/creative-director-skill?style=flat-square&label=) |
+| [zhuyansen/new-term-radar](https://github.com/zhuyansen/new-term-radar) | Spots new AI keywords before SEO tools list them. | ![](https://img.shields.io/github/stars/zhuyansen/new-term-radar?style=flat-square&label=) |
+| [tsingyuai/growth-lab](https://github.com/tsingyuai/growth-lab) | End-to-end growth agent: research, run campaigns, learn from results. | ![](https://img.shields.io/github/stars/tsingyuai/growth-lab?style=flat-square&label=) |
+| [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills) | Full website lifecycle: brand, design, content, SEO, dev and growth. | ![](https://img.shields.io/github/stars/rampstackco/claude-skills?style=flat-square&label=) |
+| [wondelai/skills](https://github.com/wondelai/skills) | Business, marketing and UX frameworks from bestselling books. | ![](https://img.shields.io/github/stars/wondelai/skills?style=flat-square&label=) |
 
 [⬆ back to top](#top)
 
@@ -308,6 +387,19 @@ Make Claude plan, test, debug and ship like a senior engineer.
 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Scans skills for prompt injection, exfiltration and supply-chain risks before you install them. | ![](https://img.shields.io/github/stars/NVIDIA/SkillSpector?style=flat-square&label=) |
 | [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | 800+ security skills mapped to MITRE ATT&CK and NIST CSF. | ![](https://img.shields.io/github/stars/mukul975/Anthropic-Cybersecurity-Skills?style=flat-square&label=) |
 | [BagelHole/DevOps-Security-Agent-Skills](https://github.com/BagelHole/DevOps-Security-Agent-Skills) | DevOps, infra hardening and compliance (SOC2/ISO27001) skills. | ![](https://img.shields.io/github/stars/BagelHole/DevOps-Security-Agent-Skills?style=flat-square&label=) |
+| [trailofbits/skills](https://github.com/trailofbits/skills) | Trail of Bits skills for security research, vulnerability detection and audits. | ![](https://img.shields.io/github/stars/trailofbits/skills?style=flat-square&label=) |
+| [trailofbits/skills-curated](https://github.com/trailofbits/skills-curated) | Trail of Bits' community-vetted plugin marketplace. | ![](https://img.shields.io/github/stars/trailofbits/skills-curated?style=flat-square&label=) |
+| [affaan-m/agentshield](https://github.com/affaan-m/agentshield) | Scans agent configs, MCP servers and tool permissions for vulnerabilities. | ![](https://img.shields.io/github/stars/affaan-m/agentshield?style=flat-square&label=) |
+| [openqodex/openqodex](https://github.com/openqodex/openqodex) | Separate AI reviewer checks every change your agent writes before you push. | ![](https://img.shields.io/github/stars/openqodex/openqodex?style=flat-square&label=) |
+| [secfoo-com/secfoo](https://github.com/secfoo-com/secfoo) | AI security review: SAST, secrets, SCA, threat modeling, SARIF for CI. | ![](https://img.shields.io/github/stars/secfoo-com/secfoo?style=flat-square&label=) |
+| [jmanico/grim-prompter](https://github.com/jmanico/grim-prompter) | Evidence-traced threat models of your repo (STRIDE, PASTA, LINDDUN). | ![](https://img.shields.io/github/stars/jmanico/grim-prompter?style=flat-square&label=) |
+| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | Fast Rust scanner for XSS, SQL injection, leaked secrets and CVEs. | ![](https://img.shields.io/github/stars/erkamyaman/safe-anything?style=flat-square&label=) |
+| [hashgraph-online/hol-guard](https://github.com/hashgraph-online/hol-guard) | Runtime firewall that blocks risky tools, secret access and malicious skills. | ![](https://img.shields.io/github/stars/hashgraph-online/hol-guard?style=flat-square&label=) |
+| [eugene1g/agent-safehouse](https://github.com/eugene1g/agent-safehouse) | Sandboxes local agents so they touch only what they need (macOS). | ![](https://img.shields.io/github/stars/eugene1g/agent-safehouse?style=flat-square&label=) |
+| [strongdm/leash](https://github.com/strongdm/leash) | Runs agents in a policy-controlled container (by StrongDM). | ![](https://img.shields.io/github/stars/strongdm/leash?style=flat-square&label=) |
+| [berabuddies/Semia](https://github.com/berabuddies/Semia) | Security audit for agent skills before you install them. | ![](https://img.shields.io/github/stars/berabuddies/Semia?style=flat-square&label=) |
+| [phasehq/console](https://github.com/phasehq/console) | Keeps secrets out of reach of AI agents. | ![](https://img.shields.io/github/stars/phasehq/console?style=flat-square&label=) |
+| [7onez/cti-expert](https://github.com/7onez/cti-expert) | Cyber threat intelligence and OSINT analysis with structured reports. | ![](https://img.shields.io/github/stars/7onez/cti-expert?style=flat-square&label=) |
 
 [⬆ back to top](#top)
 
@@ -318,7 +410,12 @@ Make Claude plan, test, debug and ship like a senior engineer.
 | Repository | What it does | Stars |
 |---|---|---|
 | [itsmostafa/aws-agent-skills](https://github.com/itsmostafa/aws-agent-skills) | AWS skills for agents. | ![](https://img.shields.io/github/stars/itsmostafa/aws-agent-skills?style=flat-square&label=) |
-| [data-goblin/power-bi-agentic-development](https://github.com/data-goblin/power-bi-agentic-development) | Power BI and Microsoft Fabric skills, agents and hooks. | ![](https://img.shields.io/github/stars/data-goblin/power-bi-agentic-development?style=flat-square&label=) |
+| [antonbabenko/terraform-skill](https://github.com/antonbabenko/terraform-skill) | Terraform and OpenTofu: testing, modules, CI/CD and production patterns. | ![](https://img.shields.io/github/stars/antonbabenko/terraform-skill?style=flat-square&label=) |
+| [LukasNiessen/terrashark](https://github.com/LukasNiessen/terrashark) | Grounds Terraform output in HashiCorp best practices to cut hallucinations. | ![](https://img.shields.io/github/stars/LukasNiessen/terrashark?style=flat-square&label=) |
+| [LukasNiessen/kubernetes-skill](https://github.com/LukasNiessen/kubernetes-skill) | Kubernetes and Helm best practices to cut hallucinated manifests. | ![](https://img.shields.io/github/stars/LukasNiessen/kubernetes-skill?style=flat-square&label=) |
+| [modulestf/modulestf](https://github.com/modulestf/modulestf) | Review and build Terraform modules the terraform-aws-modules way. | ![](https://img.shields.io/github/stars/modulestf/modulestf?style=flat-square&label=) |
+| [mikehasa/golive-skill](https://github.com/mikehasa/golive-skill) | Take an agent-built app live: hosting, database, domain, email and payments. | ![](https://img.shields.io/github/stars/mikehasa/golive-skill?style=flat-square&label=) |
+| [Lifecycle-Innovations-Limited/claude-ops](https://github.com/Lifecycle-Innovations-Limited/claude-ops) | Business ops plugin: inbox, monitoring, revenue, e-commerce and marketing. | ![](https://img.shields.io/github/stars/Lifecycle-Innovations-Limited/claude-ops?style=flat-square&label=) |
 
 [⬆ back to top](#top)
 
@@ -330,6 +427,8 @@ Make Claude plan, test, debug and ship like a senior engineer.
 |---|---|---|
 | [twostraws/Swift-Agent-Skills](https://github.com/twostraws/Swift-Agent-Skills) | Curated Swift and Apple-platform skills by Paul Hudson. | ![](https://img.shields.io/github/stars/twostraws/Swift-Agent-Skills?style=flat-square&label=) |
 | [new-silvermoon/awesome-android-agent-skills](https://github.com/new-silvermoon/awesome-android-agent-skills) | Modern Android: Kotlin and Jetpack Compose. | ![](https://img.shields.io/github/stars/new-silvermoon/awesome-android-agent-skills?style=flat-square&label=) |
+| [conorluddy/ios-simulator-skill](https://github.com/conorluddy/ios-simulator-skill) | Build, run and drive iOS apps in the simulator with minimal token use. | ![](https://img.shields.io/github/stars/conorluddy/ios-simulator-skill?style=flat-square&label=) |
+| [VeryGoodOpenSource/vgv-ai-flutter-plugin](https://github.com/VeryGoodOpenSource/vgv-ai-flutter-plugin) | Flutter and Dart best practices from Very Good Ventures. | ![](https://img.shields.io/github/stars/VeryGoodOpenSource/vgv-ai-flutter-plugin?style=flat-square&label=) |
 
 [⬆ back to top](#top)
 
