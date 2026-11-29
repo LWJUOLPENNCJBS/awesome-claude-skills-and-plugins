@@ -1,14 +1,14 @@
 <a id="top"></a>
 <div align="center">
 
-# Awesome Claude Skills & Plugins [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Claude Skills & Plugins
 
 **A curated, categorised list of the best Claude Skills, Claude Code plugins and plugin marketplaces.**
 
 Official · Company-maintained · Community-built · Live star counts
 
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
-[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg?style=flat-square)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 [![Last updated](https://img.shields.io/badge/updated-Nov_2026-blue.svg?style=flat-square)](#)
 [![GitHub stars](https://img.shields.io/github/stars/avinash201199/awesome-claude-skills-and-plugins?style=flat-square)](https://github.com/avinash201199/awesome-claude-skills-and-plugins/stargazers)
 
@@ -435,6 +435,4 @@ If this list saved you time, **⭐ star the repo** so more developers find it.
 
 ## 📄 License
 
-[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](LICENSE)
-
-To the extent possible under law, the maintainer has waived all copyright to this list. Each linked project keeps its own license.
+This list is released under the [MIT License](LICENSE). Each linked project keeps its own license.
