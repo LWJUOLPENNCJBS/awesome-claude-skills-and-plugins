@@ -64,7 +64,8 @@ cp -r <repo>/skills/<skill-name> .claude/skills/
 - [📊 Data & Analytics](#data-analytics) (3)
 - [🧪 Testing & QA](#testing-qa) (3)
 - [🎬 Video, Animation & 3D](#video-animation-3d) (11)
-- [📈 Marketing, SEO & Growth](#marketing-seo-growth) (26)
+- [📈 Marketing, SEO & Growth](#marketing-seo-growth) (25)
+- [📣 Social Media & Creators](#social-media-creators) (25)
 - [💼 Career & Job Search](#career-job-search) (1)
 - [🔬 Research & Science](#research-science) (5)
 - [🛡️ Security (Defensive)](#security-defensive) (16)
@@ -331,7 +332,6 @@ Make Claude plan, test, debug and ship like a senior engineer.
 | [zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) | GEO-first SEO: optimize for AI search engines. | ![](https://img.shields.io/github/stars/zubair-trabzada/geo-seo-claude?style=flat-square&label=) |
 | [Ryze-AI-Adgent/open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) | SEO MCP server and skills on your real GSC/GA4 data. | ![](https://img.shields.io/github/stars/Ryze-AI-Adgent/open-seo-mcp-skills?style=flat-square&label=) |
 | [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) | SEO, GEO and ads skills for agents. | ![](https://img.shields.io/github/stars/nowork-studio/notfair-plugin?style=flat-square&label=) |
-| [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | Skills for running an Instagram account: Reels hooks, captions and research. | ![](https://img.shields.io/github/stars/Jakeschincariol/instagram-agent-skill?style=flat-square&label=) |
 | [irinabuht12-oss/marketing-skills](https://github.com/irinabuht12-oss/marketing-skills) | 49 marketing skills for Google Ads, Meta Ads, SEO and AI visibility. | ![](https://img.shields.io/github/stars/irinabuht12-oss/marketing-skills?style=flat-square&label=) |
 | [zubair-trabzada/ai-marketing-claude](https://github.com/zubair-trabzada/ai-marketing-claude) | Marketing suite: site audits, copy, email sequences, ad campaigns and PDF reports. | ![](https://img.shields.io/github/stars/zubair-trabzada/ai-marketing-claude?style=flat-square&label=) |
 | [AgriciDaniel/claude-blog](https://github.com/AgriciDaniel/claude-blog) | Researched, answer-first blog posts scored by an independent reviewer before shipping. | ![](https://img.shields.io/github/stars/AgriciDaniel/claude-blog?style=flat-square&label=) |
@@ -343,7 +343,6 @@ Make Claude plan, test, debug and ship like a senior engineer.
 | [boringmarketer/boring-marketing-skills](https://github.com/boringmarketer/boring-marketing-skills) | 32 practical skills for positioning, copy, landing pages, ads and local business. | ![](https://img.shields.io/github/stars/boringmarketer/boring-marketing-skills?style=flat-square&label=) |
 | [indranilbanerjee/digital-marketing-pro](https://github.com/indranilbanerjee/digital-marketing-pro) | Digital marketing OS: strategy, SEO, paid media, content, CRM and analytics. | ![](https://img.shields.io/github/stars/indranilbanerjee/digital-marketing-pro?style=flat-square&label=) |
 | [Yuzzyuk/marketing-os](https://github.com/Yuzzyuk/marketing-os) | A marketing department in one skill: audits, hook engine, graded copy, launches. | ![](https://img.shields.io/github/stars/Yuzzyuk/marketing-os?style=flat-square&label=) |
-| [social-media-skills/skills](https://github.com/social-media-skills/skills) | 106 social media skills for strategy, writing, video and platform growth. | ![](https://img.shields.io/github/stars/social-media-skills/skills?style=flat-square&label=) |
 | [BrianRWagner/ai-marketing-skills](https://github.com/BrianRWagner/ai-marketing-skills) | 20 marketing and branding skills that actually execute. | ![](https://img.shields.io/github/stars/BrianRWagner/ai-marketing-skills?style=flat-square&label=) |
 | [Affitor/affiliate-skills](https://github.com/Affitor/affiliate-skills) | 50 affiliate-marketing skills from research to landing page. | ![](https://img.shields.io/github/stars/Affitor/affiliate-skills?style=flat-square&label=) |
 | [smixs/creative-director-skill](https://github.com/smixs/creative-director-skill) | Creative-director ideation backed by a library of award-winning ad cases. | ![](https://img.shields.io/github/stars/smixs/creative-director-skill?style=flat-square&label=) |
@@ -351,6 +350,43 @@ Make Claude plan, test, debug and ship like a senior engineer.
 | [tsingyuai/growth-lab](https://github.com/tsingyuai/growth-lab) | End-to-end growth agent: research, run campaigns, learn from results. | ![](https://img.shields.io/github/stars/tsingyuai/growth-lab?style=flat-square&label=) |
 | [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills) | Full website lifecycle: brand, design, content, SEO, dev and growth. | ![](https://img.shields.io/github/stars/rampstackco/claude-skills?style=flat-square&label=) |
 | [wondelai/skills](https://github.com/wondelai/skills) | Business, marketing and UX frameworks from bestselling books. | ![](https://img.shields.io/github/stars/wondelai/skills?style=flat-square&label=) |
+| [ivangfalco/ads-skills](https://github.com/ivangfalco/ads-skills) | LinkedIn, Meta and Google Ads strategy and API scripts from a head of growth. | ![](https://img.shields.io/github/stars/ivangfalco/ads-skills?style=flat-square&label=) |
+
+[⬆ back to top](#top)
+
+<a id="social-media-creators"></a>
+
+## 📣 Social Media & Creators
+
+Skills for LinkedIn, Instagram, YouTube, X and Reddit. Use them to draft and research, and keep posting in your own hands: automated posting and fake engagement break most platforms' rules.
+
+| Repository | What it does | Stars |
+|---|---|---|
+| [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) | **All platforms** · Outlier posts, comment mining, competitor teardowns and trends across TikTok, Instagram, YouTube, Reddit, X and LinkedIn. | ![](https://img.shields.io/github/stars/ScrapeCreators/social-media-research-skills?style=flat-square&label=) |
+| [social-media-skills/skills](https://github.com/social-media-skills/skills) | **All platforms** · 106 skills for strategy, writing, video, design, growth and analytics. | ![](https://img.shields.io/github/stars/social-media-skills/skills?style=flat-square&label=) |
+| [blacktwist/social-media-skills](https://github.com/blacktwist/social-media-skills) | **All platforms** · Content strategy and writing for text-first platforms: X, LinkedIn, Threads, Bluesky. | ![](https://img.shields.io/github/stars/blacktwist/social-media-skills?style=flat-square&label=) |
+| [aaaronmiller/create-viral-content](https://github.com/aaaronmiller/create-viral-content) | **All platforms** · Hooks, titles, thumbnails and platform rules for Reddit, X, LinkedIn, YouTube and TikTok. | ![](https://img.shields.io/github/stars/aaaronmiller/create-viral-content?style=flat-square&label=) |
+| [UnderleveledBuilder/awesome-social-media-skills](https://github.com/UnderleveledBuilder/awesome-social-media-skills) | **All platforms** · Curated list of creator skills for X, YouTube, TikTok, LinkedIn and Chinese platforms. | ![](https://img.shields.io/github/stars/UnderleveledBuilder/awesome-social-media-skills?style=flat-square&label=) |
+| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | **LinkedIn** · Human-sounding posts, comments that get noticed, feed analysis and a posting cadence. | ![](https://img.shields.io/github/stars/sergebulaev/linkedin-skills?style=flat-square&label=) |
+| [Jakeschincariol/linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill) | **LinkedIn** · Posts from 21 hook formulas, replies, profile score, weekly plan and a humanizer. | ![](https://img.shields.io/github/stars/Jakeschincariol/linkedin-agent-skill?style=flat-square&label=) |
+| [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) | **Instagram** · Reels from scored hook formulas, viral research, caption linter and humanizer. | ![](https://img.shields.io/github/stars/Jakeschincariol/instagram-agent-skill?style=flat-square&label=) |
+| [sergebulaev/instagram-skills](https://github.com/sergebulaev/instagram-skills) | **Instagram** · Captions, carousels, hooks, hashtag strategy and a weekly plan. | ![](https://img.shields.io/github/stars/sergebulaev/instagram-skills?style=flat-square&label=) |
+| [Ootto-AI/claude-content-skills](https://github.com/Ootto-AI/claude-content-skills) | **Instagram** · Turns ideas and NotebookLM notes into scroll-stopping Reels. | ![](https://img.shields.io/github/stars/Ootto-AI/claude-content-skills?style=flat-square&label=) |
+| [tenfoldmarc/video-edit-skill](https://github.com/tenfoldmarc/video-edit-skill) | **Instagram** · Turns raw talking-head clips into a finished Reel. | ![](https://img.shields.io/github/stars/tenfoldmarc/video-edit-skill?style=flat-square&label=) |
+| [rediumvex/social-media-caption-generator-claude](https://github.com/rediumvex/social-media-caption-generator-claude) | **Instagram** · Ready-to-post captions for Reels, carousels, TikTok, Threads and Shorts. | ![](https://img.shields.io/github/stars/rediumvex/social-media-caption-generator-claude?style=flat-square&label=) |
+| [AgriciDaniel/claude-youtube](https://github.com/AgriciDaniel/claude-youtube) | **YouTube** · Channel audits, video SEO, retention scripts, thumbnails, Shorts and monetization. | ![](https://img.shields.io/github/stars/AgriciDaniel/claude-youtube?style=flat-square&label=) |
+| [TubeLabHQ/youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills) | **YouTube** · Outlier videos, niche validation, competitor research, title formulas and sponsors. | ![](https://img.shields.io/github/stars/TubeLabHQ/youtube-research-skills?style=flat-square&label=) |
+| [sergebulaev/youtube-skills](https://github.com/sergebulaev/youtube-skills) | **YouTube** · High-CTR titles, SEO descriptions, retention hooks, thumbnails and a content plan. | ![](https://img.shields.io/github/stars/sergebulaev/youtube-skills?style=flat-square&label=) |
+| [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit) | **YouTube** · Edit videos, Reels and Shorts: transcript cuts, storytelling and motion graphics. | ![](https://img.shields.io/github/stars/nateherkai/herk-edit-kit?style=flat-square&label=) |
+| [appariciojunior/video-editor-skills](https://github.com/appariciojunior/video-editor-skills) | **YouTube** · First-pass editing in DaVinci Resolve: cuts, B-roll, captions, music and export. | ![](https://img.shields.io/github/stars/appariciojunior/video-editor-skills?style=flat-square&label=) |
+| [sirioberati/YouTube-AI-Motion-Graphics](https://github.com/sirioberati/YouTube-AI-Motion-Graphics) | **YouTube** · 74 animated explainer boards synced to your voiceover. | ![](https://img.shields.io/github/stars/sirioberati/YouTube-AI-Motion-Graphics?style=flat-square&label=) |
+| [artemchuikin/youtube-skills](https://github.com/artemchuikin/youtube-skills) | **YouTube** · Get transcripts, search YouTube, read channels and playlists. | ![](https://img.shields.io/github/stars/artemchuikin/youtube-skills?style=flat-square&label=) |
+| [JimmyLv/bibigpt-skill](https://github.com/JimmyLv/bibigpt-skill) | **YouTube** · Summarize YouTube videos and podcasts with timestamps. | ![](https://img.shields.io/github/stars/JimmyLv/bibigpt-skill?style=flat-square&label=) |
+| [sergebulaev/x-skills](https://github.com/sergebulaev/x-skills) | **X / Twitter** · Tweets, threads and replies in your own voice, with AI tells removed. | ![](https://img.shields.io/github/stars/sergebulaev/x-skills?style=flat-square&label=) |
+| [Jakeschincariol/x-agent-skill](https://github.com/Jakeschincariol/x-agent-skill) | **X / Twitter** · Posts from 21 hook formulas, threads, replies, profile score and analytics audit. | ![](https://img.shields.io/github/stars/Jakeschincariol/x-agent-skill?style=flat-square&label=) |
+| [alchaincyf/x-mentor-skill](https://github.com/alchaincyf/x-mentor-skill) | **X / Twitter** · Growth playbook distilled from top X creators (Chinese). | ![](https://img.shields.io/github/stars/alchaincyf/x-mentor-skill?style=flat-square&label=) |
+| [openslow/reddit-skill](https://github.com/openslow/reddit-skill) | **Reddit** · Search and read Reddit through the official API. | ![](https://img.shields.io/github/stars/openslow/reddit-skill?style=flat-square&label=) |
+| [mikefutia/reddit-research-agent](https://github.com/mikefutia/reddit-research-agent) | **Reddit** · Research what people say about a topic across subreddits. | ![](https://img.shields.io/github/stars/mikefutia/reddit-research-agent?style=flat-square&label=) |
 
 [⬆ back to top](#top)
 
